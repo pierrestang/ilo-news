@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-11-27T16:15:08.616Z",
+  "updated_at": "2026-11-28T15:07:55.752Z",
   "articles": [
     {
-      "title": "Budget 2027 : le Sénat vote une baisse de TVA à 5,5 % pour l'investissement locatif",
+      "title": "Budget 2027 : le Sénat vote une baisse de TVA à 5,5 % pour relancer l'investissement locatif",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/economie/immobilier/budget-2027-pour-tenter-de-relancer-l-investissement-locatif-le-senat-vote-une-baisse-de-tva-a-5-5-31693120.php",
-      "published_label": "aujourd'hui"
+      "published_label": "hier"
     },
     {
-      "title": "Passoires thermiques : le gouvernement maintient l'interdiction de louer malgré le RN",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/societe/logement/passoires-energetiques-le-gouvernement-ne-portera-pas-la-suppression-de-l-interdiction-de-louer-defendue-par-le-rn-assure-vincent-jeanbrun-31663942.php",
-      "published_label": "avant-hier"
-    },
-    {
-      "title": "Crise du logement : l'Assemblée nationale adopte en première lecture le projet de loi de relance",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/societe/logement/crise-du-logement-l-assemblee-nationale-adopte-en-premiere-lecture-le-projet-de-loi-de-relance-31656872.php",
-      "published_label": "avant-hier"
-    },
-    {
-      "title": "Dispositif Jeanbrun : pourquoi il n'est pas rentable pour les studios de moins de 30 m²",
+      "title": "Dispositif Jeanbrun : une astuce fiscale pour rendre l'achat dans le neuf plus rentable",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/investissement-locatif-le-dispositif-d-incitation-fiscale-jeanbrun-n-est-pas-interessant-pour-les-petites-surfaces-20261127",
+      "url": "https://immobilier.lefigaro.fr/article/immobilier-cette-astuce-meconnue-qui-rend-l-achat-dans-le-neuf-beaucoup-plus-rentable-20261127",
+      "published_label": "hier"
+    },
+    {
+      "title": "Encadrement des loyers prolongé : les loyers maximaux dévoilés par ville et quartier",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/decouvrez-les-loyers-a-ne-pas-depasser-pour-votre-logement-apres-la-prolongation-de-leur-encadrement-20261128",
       "published_label": "aujourd'hui"
     },
     {
-      "title": "Encadrement des loyers : une faille préfectorale permet à certains propriétaires de le contourner",
+      "title": "Passoires thermiques : le gouvernement refuse de supprimer l'interdiction de location",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/la-bevue-des-prefets-qui-permet-aux-proprietaires-d-eviter-l-encadrement-des-loyers-20261126",
-      "published_label": "aujourd'hui"
+      "url": "https://immobilier.lefigaro.fr/article/defendue-par-le-rn-l-interdiction-de-louer-des-passoires-thermiques-ne-sera-pas-portee-par-le-gouvernement-20261125",
+      "published_label": "il y a 3 jours"
+    },
+    {
+      "title": "Bassin d'Arcachon : les projets Pichet à Lanton définitivement abandonnés par la nouvelle municipalité",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/lanton/bassin-d-arcachon-les-projets-pichet-a-lanton-definitivement-enterres-par-la-nouvelle-municipalite-31678478.php",
+      "published_label": "hier"
     }
   ]
 }
