@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-11-30T18:30:12.430Z",
+  "updated_at": "2026-12-02T01:22:42.727Z",
   "articles": [
     {
-      "title": "Ces 10 villes où acheter un logement est rentable en moins de 11 ans",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/la-propriete-privee-un-reve-francais-qui-se-fissure-ces-10-villes-ou-acheter-un-logement-est-rentable-en-moins-de-11-ans-20261130",
-      "published_label": "ce matin"
+      "title": "Bordeaux : une charte pour accélérer l'instruction des projets de logements collectifs",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/bordeaux/immobilier-a-bordeaux-une-charte-de-bonnes-pratiques-pour-accelerer-l-instruction-des-projets-de-logements-collectifs-31735375.php",
+      "published_label": "hier"
     },
     {
-      "title": "Encadrement des loyers prolongé : les plafonds par ville et quartier",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/decouvrez-les-loyers-a-ne-pas-depasser-pour-votre-logement-apres-la-prolongation-de-leur-encadrement-20261128",
-      "published_label": "il y a 2 jours"
+      "title": "Cap Ferret : démolition partielle confirmée pour une villa de luxe hors limites",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/lege-cap-ferret/bassin-d-arcachon-la-justice-confirme-la-demolition-partielle-d-une-villa-de-luxe-construite-en-limite-de-propriete-au-cap-ferret-31651619.php",
+      "published_label": "hier"
     },
     {
       "title": "Pays basque : premier bilan positif du règlement de compensation des meublés de tourisme",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/pyrenees-atlantiques/bayonne/pays-basque-l-agglo-tire-un-premier-bilan-positif-du-reglement-de-compensation-des-meubles-de-tourisme-31683829.php",
+      "published_label": "hier"
+    },
+    {
+      "title": "Le marché immobilier suspendu à la présidentielle 2027",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/envie-de-pierre-peur-du-vide-le-marche-de-l-immobilier-suspendu-a-la-presidentielle-de-2027-20261201",
       "published_label": "ce matin"
     },
     {
-      "title": "Comment sont taxés les logements vides et les résidences secondaires dès 2027 ?",
-      "source": "Le Monde Immobilier",
-      "url": "https://www.lemonde.fr/argent/article/2026/11/28/comment-sont-taxes-les-logements-vides-et-les-residences-secondaires_6816069_1657007.html",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "Cap-Ferret : la justice confirme la démolition partielle d'une villa construite en limite de propriété",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/lege-cap-ferret/bassin-d-arcachon-la-justice-confirme-la-demolition-partielle-d-une-villa-de-luxe-construite-en-limite-de-propriete-au-cap-ferret-31651619.php",
-      "published_label": "ce matin"
+      "title": "Ces 10 villes où acheter un logement est rentable en moins de 11 ans",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/la-propriete-privee-un-reve-francais-qui-se-fissure-ces-10-villes-ou-acheter-un-logement-est-rentable-en-moins-de-11-ans-20261130",
+      "published_label": "hier"
     }
   ]
 }
