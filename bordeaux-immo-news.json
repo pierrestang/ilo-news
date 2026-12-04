@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-03T06:22:54.811Z",
+  "updated_at": "2026-12-04T14:23:34.536Z",
   "articles": [
     {
-      "title": "Bordeaux : le prix du logement neuf continue de chuter dans la métropole",
+      "title": "Immobilier à Bordeaux : le prix du logement neuf continue de chuter",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/gironde/bordeaux/immobilier-dans-la-metropole-particulierement-a-bordeaux-le-prix-du-logement-neuf-chute-toujours-31625634.php",
-      "published_label": "il y a 2 jours"
+      "published_label": "hier"
     },
     {
-      "title": "Gironde : le marché immobilier à contre-courant, la baisse des prix se poursuit",
+      "title": "Gironde : le marché immobilier à contre-courant de la tendance nationale",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/gironde/bordeaux/immobilier-on-mange-notre-pain-noir-pourquoi-la-gironde-reste-a-contre-courant-de-la-tendance-nationale-31537025.php",
-      "published_label": "il y a 2 jours"
+      "published_label": "hier"
     },
     {
-      "title": "Immobilier : prix en baisse et taux à 4%, les transactions marqueront le pas en 2027",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/economie/immobilier/immobilier-des-prix-en-baisse-des-taux-d-interet-qui-flirtent-avec-les-4-et-des-transactions-qui-devraient-marquer-le-pas-en-2027-31751780.php",
-      "published_label": "il y a 2 jours"
+      "title": "Crédit immobilier : les taux approchent 4 %, les dossiers se resserrent",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/credit-immobilier-les-taux-approchent-4-les-dossiers-se-resserrent-20261204",
+      "published_label": "aujourd'hui"
     },
     {
-      "title": "Bordeaux : une charte pour accélérer l'instruction des projets de logements collectifs",
+      "title": "Échec de la commission mixte paritaire sur le projet de loi logement",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/immobilier-a-bordeaux-une-charte-de-bonnes-pratiques-pour-accelerer-l-instruction-des-projets-de-logements-collectifs-31735375.php",
-      "published_label": "il y a 3 jours"
+      "url": "https://www.sudouest.fr/societe/logement/crise-du-logement-deputes-et-senateurs-echouent-a-s-accorder-sur-le-projet-de-loi-31764724.php",
+      "published_label": "hier"
     },
     {
       "title": "La taxe foncière, déjà doublée en 20 ans, va encore flamber en 2027",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/la-hausse-de-la-taxe-fonciere-qui-a-double-en-20-ans-va-de-nouveau-flamber-en-2027-20261202",
-      "published_label": "il y a 2 jours"
+      "published_label": "hier"
     }
   ]
 }
