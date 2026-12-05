@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-04T14:23:34.536Z",
+  "updated_at": "2026-12-05T15:16:20.213Z",
   "articles": [
     {
-      "title": "Immobilier à Bordeaux : le prix du logement neuf continue de chuter",
+      "title": "Loi sur la réparation résiliente des logements adoptée par le Parlement",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/immobilier-dans-la-metropole-particulierement-a-bordeaux-le-prix-du-logement-neuf-chute-toujours-31625634.php",
+      "url": "https://www.sudouest.fr/environnement/catastrophes-naturelles/catastrophes-naturelles-le-parlement-adopte-la-loi-sur-la-reparation-resiliente-des-logements-31785144.php",
       "published_label": "hier"
     },
     {
-      "title": "Gironde : le marché immobilier à contre-courant de la tendance nationale",
+      "title": "Crise du logement : députés et sénateurs échouent à s'accorder sur le projet de loi",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/immobilier-on-mange-notre-pain-noir-pourquoi-la-gironde-reste-a-contre-courant-de-la-tendance-nationale-31537025.php",
-      "published_label": "hier"
+      "url": "https://www.sudouest.fr/societe/logement/crise-du-logement-deputes-et-senateurs-echouent-a-s-accorder-sur-le-projet-de-loi-31764724.php",
+      "published_label": "il y a 2 jours"
+    },
+    {
+      "title": "À Bordeaux, les acteurs de l'habitat social plaident pour le bail réel solidaire",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/bordeaux/certains-ne-croyaient-pas-au-brs-la-realite-prouve-que-ca-marche-a-bordeaux-les-acteurs-de-l-habitat-social-plaident-pour-le-bail-reel-solidaire-31751908.php",
+      "published_label": "il y a 2 jours"
     },
     {
       "title": "Crédit immobilier : les taux approchent 4 %, les dossiers se resserrent",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/credit-immobilier-les-taux-approchent-4-les-dossiers-se-resserrent-20261204",
-      "published_label": "aujourd'hui"
-    },
-    {
-      "title": "Échec de la commission mixte paritaire sur le projet de loi logement",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/societe/logement/crise-du-logement-deputes-et-senateurs-echouent-a-s-accorder-sur-le-projet-de-loi-31764724.php",
       "published_label": "hier"
     },
     {
-      "title": "La taxe foncière, déjà doublée en 20 ans, va encore flamber en 2027",
+      "title": "Réduire les frais de notaire pour les seniors : un rapport propose un choc fiscal",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/la-hausse-de-la-taxe-fonciere-qui-a-double-en-20-ans-va-de-nouveau-flamber-en-2027-20261202",
-      "published_label": "hier"
+      "url": "https://immobilier.lefigaro.fr/article/creer-un-choc-fiscal-pour-les-inciter-a-vendre-ce-rapport-propose-de-reduire-les-frais-de-notaire-pour-les-seniors-qui-achetent-plus-petit-20261205",
+      "published_label": "aujourd'hui"
     }
   ]
 }
