@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-05T15:16:20.213Z",
+  "updated_at": "2026-12-06T15:18:58.503Z",
   "articles": [
     {
-      "title": "Loi sur la réparation résiliente des logements adoptée par le Parlement",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/environnement/catastrophes-naturelles/catastrophes-naturelles-le-parlement-adopte-la-loi-sur-la-reparation-resiliente-des-logements-31785144.php",
-      "published_label": "hier"
-    },
-    {
-      "title": "Crise du logement : députés et sénateurs échouent à s'accorder sur le projet de loi",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/societe/logement/crise-du-logement-deputes-et-senateurs-echouent-a-s-accorder-sur-le-projet-de-loi-31764724.php",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "À Bordeaux, les acteurs de l'habitat social plaident pour le bail réel solidaire",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/certains-ne-croyaient-pas-au-brs-la-realite-prouve-que-ca-marche-a-bordeaux-les-acteurs-de-l-habitat-social-plaident-pour-le-bail-reel-solidaire-31751908.php",
-      "published_label": "il y a 2 jours"
+      "title": "Loi logement : RN, LR et gauche bloquent le projet de loi du gouvernement",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/le-logement-merite-mieux-que-cette-copie-indigente-pourquoi-le-rn-et-la-gauche-ont-mis-un-coup-d-arret-au-projet-de-loi-sur-le-logement-20261203",
+      "published_label": "il y a 3 jours"
     },
     {
       "title": "Crédit immobilier : les taux approchent 4 %, les dossiers se resserrent",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/credit-immobilier-les-taux-approchent-4-les-dossiers-se-resserrent-20261204",
+      "published_label": "avant-hier"
+    },
+    {
+      "title": "Logement social : le gouvernement retire le droit de veto des maires du projet de loi",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/societe/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires-31800820.php",
       "published_label": "hier"
     },
     {
       "title": "Réduire les frais de notaire pour les seniors : un rapport propose un choc fiscal",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/creer-un-choc-fiscal-pour-les-inciter-a-vendre-ce-rapport-propose-de-reduire-les-frais-de-notaire-pour-les-seniors-qui-achetent-plus-petit-20261205",
-      "published_label": "aujourd'hui"
+      "published_label": "hier"
+    },
+    {
+      "title": "Incendies Gironde 2026 : les sénateurs réclament une loi pour accélérer la reconstruction",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/incendies-de-l-ete-2026-apres-la-tribune-de-21-maires-les-senateurs-socialistes-de-gironde-fustigent-une-situation-irresponsable-et-inacceptable-31794195.php",
+      "published_label": "hier"
     }
   ]
 }
