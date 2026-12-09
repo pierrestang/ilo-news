@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-08T17:44:25.512Z",
+  "updated_at": "2026-12-09T20:02:21.952Z",
   "articles": [
     {
-      "title": "Bordeaux : rénovation urbaine des Aubiers, 50M€ investis par Aquitanis dès 2027",
+      "title": "Catastrophes naturelles : un coût record de 7,3 milliards d'euros en France en 2026",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/quartier-des-aubiers-a-bordeaux-refonte-des-pieds-d-immeuble-nouvelle-bibliotheque-la-derniere-salve-du-projet-de-renovation-urbaine-31826447.php",
-      "published_label": "ce matin"
+      "url": "https://www.sudouest.fr/environnement/catastrophes-naturelles/catastrophes-naturelles-un-cout-record-de-7-3-milliards-d-euros-en-france-pour-l-annee-2026-c-est-evidemment-phenomenal-previent-roland-lescure-31852426.php",
+      "published_label": "hier"
     },
     {
-      "title": "Quotas HLM : 68% des communes en retard sur leurs objectifs, amendes en vue",
+      "title": "Bordeaux – Quartier des Aubiers : 50 M€ investis pour la rénovation urbaine dès 2027",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/bordeaux/quartier-des-aubiers-a-bordeaux-refonte-des-pieds-d-immeuble-nouvelle-bibliotheque-la-derniere-salve-du-projet-de-renovation-urbaine-31826447.php",
+      "published_label": "hier"
+    },
+    {
+      "title": "Érosion à Soulac-sur-Mer : la collectivité envisage d'acquérir le foncier du camping menacé",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/soulac-sur-mer/erosion-a-soulac-sur-mer-la-collectivite-envisage-d-acquerir-le-foncier-du-camping-les-sables-d-argent-31838819.php",
+      "published_label": "hier"
+    },
+    {
+      "title": "Quotas HLM : deux tiers des communes en retard sur leurs objectifs 2023-2025",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/ile-de-france/paris/quotas-de-hlm-deux-tiers-des-communes-n-ont-pas-atteint-leurs-objectifs-2023-2025-et-risquent-une-amende-31819110.php",
       "published_label": "hier"
     },
     {
-      "title": "Logement social : le gouvernement retire le droit de veto des maires du projet de loi",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/societe/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires-31800820.php",
-      "published_label": "il y a 3 jours"
-    },
-    {
-      "title": "Refus de prêt : la justice refuse de rembourser les 11 500€ de dépôt de garantie",
+      "title": "Rénovation énergétique : séquestrer les loyers des propriétaires inactifs, proposition Tondelier",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/malgre-deux-refus-de-pret-immobilier-la-justice-refuse-de-lui-rendre-les-11-500-euros-de-depot-de-garantie-verses-lors-du-compromis-20261208",
-      "published_label": "ce matin"
-    },
-    {
-      "title": "Devenir propriétaire sans banque : trois primo-accédants témoignent",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/notre-apport-etait-beaucoup-trop-juste-comment-ils-sont-devenus-proprietaires-sans-passer-par-les-banques-20261205",
-      "published_label": "hier"
+      "url": "https://immobilier.lefigaro.fr/article/sequestrer-les-loyers-des-proprietaires-qui-ont-les-moyens-et-ne-font-pas-les-travaux-une-mesure-de-coercition-proposee-par-marine-tondelier-20261209",
+      "published_label": "aujourd'hui"
     }
   ]
 }
