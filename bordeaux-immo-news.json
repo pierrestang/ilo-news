@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-09T20:02:21.952Z",
+  "updated_at": "2026-12-10T22:00:20.936Z",
   "articles": [
     {
-      "title": "Catastrophes naturelles : un coût record de 7,3 milliards d'euros en France en 2026",
+      "title": "MaPrimeRénov' : le budget 2027 amputé de plus d'un milliard d'euros",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/societe/logement/maprimerenov-nouveau-coup-de-rabot-sur-le-dispositif-d-aide-a-la-renovation-energetique-le-budget-2027-va-baisser-de-plus-d-un-milliard-d-euros-31859290.php",
+      "published_label": "aujourd'hui"
+    },
+    {
+      "title": "Quartier des Aubiers à Bordeaux : 50M€ investis dans la rénovation urbaine",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/bordeaux/quartier-des-aubiers-a-bordeaux-refonte-des-pieds-d-immeuble-nouvelle-bibliotheque-la-derniere-salve-du-projet-de-renovation-urbaine-31826447.php",
+      "published_label": "avant-hier"
+    },
+    {
+      "title": "Catastrophes naturelles : coût record de 7,3 milliards d'euros en France en 2026",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/environnement/catastrophes-naturelles/catastrophes-naturelles-un-cout-record-de-7-3-milliards-d-euros-en-france-pour-l-annee-2026-c-est-evidemment-phenomenal-previent-roland-lescure-31852426.php",
       "published_label": "hier"
     },
     {
-      "title": "Bordeaux – Quartier des Aubiers : 50 M€ investis pour la rénovation urbaine dès 2027",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/quartier-des-aubiers-a-bordeaux-refonte-des-pieds-d-immeuble-nouvelle-bibliotheque-la-derniere-salve-du-projet-de-renovation-urbaine-31826447.php",
-      "published_label": "hier"
-    },
-    {
-      "title": "Érosion à Soulac-sur-Mer : la collectivité envisage d'acquérir le foncier du camping menacé",
+      "title": "Érosion côtière à Soulac-sur-Mer : la collectivité veut racheter le foncier menacé",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/gironde/soulac-sur-mer/erosion-a-soulac-sur-mer-la-collectivite-envisage-d-acquerir-le-foncier-du-camping-les-sables-d-argent-31838819.php",
-      "published_label": "hier"
+      "published_label": "avant-hier"
     },
     {
-      "title": "Quotas HLM : deux tiers des communes en retard sur leurs objectifs 2023-2025",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/ile-de-france/paris/quotas-de-hlm-deux-tiers-des-communes-n-ont-pas-atteint-leurs-objectifs-2023-2025-et-risquent-une-amende-31819110.php",
-      "published_label": "hier"
-    },
-    {
-      "title": "Rénovation énergétique : séquestrer les loyers des propriétaires inactifs, proposition Tondelier",
+      "title": "Dépenses de Noël : attention à votre capacité d'emprunt immobilier",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/sequestrer-les-loyers-des-proprietaires-qui-ont-les-moyens-et-ne-font-pas-les-travaux-une-mesure-de-coercition-proposee-par-marine-tondelier-20261209",
-      "published_label": "aujourd'hui"
+      "url": "https://immobilier.lefigaro.fr/article/cadeaux-de-noel-repas-du-reveillon-et-decorations-attention-a-vos-depenses-si-vous-voulez-souscrire-un-credit-immobilier-20261209",
+      "published_label": "hier"
     }
   ]
 }
