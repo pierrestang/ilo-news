@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-10T22:00:20.936Z",
+  "updated_at": "2026-12-11T22:56:43.432Z",
   "articles": [
     {
-      "title": "MaPrimeRénov' : le budget 2027 amputé de plus d'un milliard d'euros",
+      "title": "MaPrimeRénov' 2027 : le budget amputé de plus d'un milliard d'euros",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/societe/logement/maprimerenov-nouveau-coup-de-rabot-sur-le-dispositif-d-aide-a-la-renovation-energetique-le-budget-2027-va-baisser-de-plus-d-un-milliard-d-euros-31859290.php",
-      "published_label": "aujourd'hui"
+      "published_label": "hier"
     },
     {
-      "title": "Quartier des Aubiers à Bordeaux : 50M€ investis dans la rénovation urbaine",
+      "title": "Logements vacants : une taxe renforcée s'appliquera automatiquement en 2027",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/quartier-des-aubiers-a-bordeaux-refonte-des-pieds-d-immeuble-nouvelle-bibliotheque-la-derniere-salve-du-projet-de-renovation-urbaine-31826447.php",
-      "published_label": "avant-hier"
+      "url": "https://www.sudouest.fr/economie/immobilier/immobilier-au-pays-basque/rencontres-sud-ouest-de-l-immobilier-les-logements-vacants-seront-plus-lourdement-taxes-en-2027-31846873.php",
+      "published_label": "hier"
+    },
+    {
+      "title": "Percée de Lisnard : impact sur les taux d'emprunt immobilier",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/la-percee-de-david-lisnard-va-t-elle-reussir-a-redonner-le-sourire-aux-futurs-proprietaires-immobiliers-20261211",
+      "published_label": "hier"
+    },
+    {
+      "title": "Marché immobilier sous tension au Pays basque : professionnels et élus cherchent des solutions",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/economie/immobilier/immobilier-au-pays-basque/rencontres-sud-ouest-de-l-immobilier-au-chevet-d-un-marche-sous-tension-31851710.php",
+      "published_label": "hier"
     },
     {
       "title": "Catastrophes naturelles : coût record de 7,3 milliards d'euros en France en 2026",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/environnement/catastrophes-naturelles/catastrophes-naturelles-un-cout-record-de-7-3-milliards-d-euros-en-france-pour-l-annee-2026-c-est-evidemment-phenomenal-previent-roland-lescure-31852426.php",
-      "published_label": "hier"
-    },
-    {
-      "title": "Érosion côtière à Soulac-sur-Mer : la collectivité veut racheter le foncier menacé",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/soulac-sur-mer/erosion-a-soulac-sur-mer-la-collectivite-envisage-d-acquerir-le-foncier-du-camping-les-sables-d-argent-31838819.php",
-      "published_label": "avant-hier"
-    },
-    {
-      "title": "Dépenses de Noël : attention à votre capacité d'emprunt immobilier",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/cadeaux-de-noel-repas-du-reveillon-et-decorations-attention-a-vos-depenses-si-vous-voulez-souscrire-un-credit-immobilier-20261209",
-      "published_label": "hier"
+      "published_label": "il y a 2 jours"
     }
   ]
 }
