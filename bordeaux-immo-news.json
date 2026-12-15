@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-13T20:58:16.122Z",
+  "updated_at": "2026-12-15T00:43:07.407Z",
   "articles": [
     {
       "title": "1,15 million de logements vont sortir du statut de passoire thermique d'ici 2027",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/economie/immobilier/immobilier-1-15-million-de-logements-vont-sortir-de-la-categorie-des-passoires-thermiques-d-ici-2027-par-la-simple-reforme-du-dpe-31896919.php",
-      "published_label": "hier"
+      "published_label": "il y a 2 jours"
     },
     {
-      "title": "Crise de la construction : baisser les prix de 20 % pour compenser la hausse des taux",
+      "title": "Crise de la construction : « Il faudrait baisser nos prix de 20 % pour compenser la hausse des taux »",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/economie/immobilier/immobilier-au-pays-basque/rencontres-sud-ouest-de-l-immobilier-il-faudrait-baisser-nos-prix-de-20-pour-compenser-la-hausse-des-taux-annonce-pascal-thibaut-president-d-aedifim-31847030.php",
-      "published_label": "hier"
+      "published_label": "il y a 2 jours"
     },
     {
-      "title": "Les logements vacants seront plus lourdement taxés en 2027",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/economie/immobilier/immobilier-au-pays-basque/rencontres-sud-ouest-de-l-immobilier-les-logements-vacants-seront-plus-lourdement-taxes-en-2027-31846873.php",
-      "published_label": "hier"
-    },
-    {
-      "title": "La SCIAPP : devenir propriétaire de façon progressive, sans emprunt bancaire classique",
+      "title": "La SCIAPP : devenir propriétaire sans emprunt bancaire classique grâce à la location-vente",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/economie/immobilier/immobilier-au-pays-basque/rencontres-sud-ouest-de-l-immobilier-avec-la-sciapp-la-location-vente-gagne-du-terrain-31847065.php",
+      "published_label": "il y a 1 jour"
+    },
+    {
+      "title": "690 villes sanctionnées pour non-respect des quotas de HLM, jusqu'à 10 millions d'euros d'amende",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/jusqu-a-10-millions-d-euros-ces-690-villes-ont-du-payer-une-amende-car-elles-n-ont-pas-respecte-les-quotas-de-hlm-20261214",
       "published_label": "aujourd'hui"
     },
     {
-      "title": "Percée de Lisnard : impact sur les taux d'emprunt et le marché immobilier",
+      "title": "Droits de succession : ce que proposent les candidats à la présidentielle 2027",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/la-percee-de-david-lisnard-va-t-elle-reussir-a-redonner-le-sourire-aux-futurs-proprietaires-immobiliers-20261211",
-      "published_label": "avant-hier"
+      "url": "https://immobilier.lefigaro.fr/article/droits-de-succession-de-l-abolition-a-la-confiscation-que-proposent-les-candidats-a-l-election-presidentielle-20261212",
+      "published_label": "il y a 2 jours"
     }
   ]
 }
