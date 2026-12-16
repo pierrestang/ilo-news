@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-16T01:57:15.558Z",
+  "updated_at": "2026-12-16T16:45:29.224Z",
   "articles": [
     {
       "title": "Bilan 2026 : hausse des taux, pouvoir d'achat en baisse, 4 m² perdus depuis 2021",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/economie/immobilier/immobilier-hausse-des-taux-d-interet-pouvoir-d-achat-en-baisse-4-m2-perdus-depuis-2021-un-bilan-2026-marque-par-la-crise-du-logement-31927114.php",
-      "published_label": "aujourd'hui"
-    },
-    {
-      "title": "Aides à l'insonorisation revalorisées pour les logements près des aéroports, dont Bordeaux",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/ile-de-france/paris/le-gouvernement-va-augmenter-les-aides-a-l-insonorisation-des-logements-proches-de-11-aeroports-dont-celui-de-bordeaux-31928017.php",
-      "published_label": "aujourd'hui"
-    },
-    {
-      "title": "La SCIAPP : devenir propriétaire sans emprunt bancaire classique, une formule qui progresse",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/economie/immobilier/immobilier-au-pays-basque/rencontres-sud-ouest-de-l-immobilier-avec-la-sciapp-la-location-vente-gagne-du-terrain-31847065.php",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "690 villes sanctionnées pour non-respect des quotas de HLM, amendes jusqu'à 10 millions €",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/jusqu-a-10-millions-d-euros-ces-690-villes-ont-du-payer-une-amende-car-elles-n-ont-pas-respecte-les-quotas-de-hlm-20261214",
       "published_label": "hier"
     },
     {
-      "title": "Inondations et retrait-gonflement : une nouvelle loi adapte le régime assurantiel",
+      "title": "Aides à l'insonorisation revalorisées pour les logements près de l'aéroport de Bordeaux",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/charente-maritime/saintes/on-amene-un-petit-peu-de-vertu-dans-ce-systeme-assurantiel-qui-en-manque-quelque-peu-inondations-retrait-gonflement-le-depute-barusseau-en-dit-plus-sur-la-loi-nouvellement-adoptee-31834947.php",
+      "url": "https://www.sudouest.fr/ile-de-france/paris/le-gouvernement-va-augmenter-les-aides-a-l-insonorisation-des-logements-proches-de-11-aeroports-dont-celui-de-bordeaux-31928017.php",
+      "published_label": "hier"
+    },
+    {
+      "title": "690 villes sanctionnées pour non-respect des quotas de HLM, amendes jusqu'à 10 M€",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/jusqu-a-10-millions-d-euros-ces-690-villes-ont-du-payer-une-amende-car-elles-n-ont-pas-respecte-les-quotas-de-hlm-20261214",
+      "published_label": "il y a 2 jours"
+    },
+    {
+      "title": "Location touristique : multiplier les plateformes peut augmenter votre imposition",
+      "source": "Le Monde Immobilier",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/16/location-touristique-pourquoi-multiplier-les-plateformes-peut-augmenter-votre-imposition_6822192_1657007.html",
+      "published_label": "aujourd'hui"
+    },
+    {
+      "title": "Promesse de vente : une acheteuse se fait passer pour morte pour se rétracter, condamnée",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/elle-pensait-echapper-a-sa-promesse-de-vente-en-se-faisant-passer-pour-morte-la-justice-lui-fait-payer-le-prix-fort-20261215",
       "published_label": "hier"
     }
   ]
