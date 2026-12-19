@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-18T12:03:30.719Z",
+  "updated_at": "2026-12-19T11:33:16.078Z",
   "articles": [
     {
-      "title": "Loi logement adoptée : passoires énergétiques et rénovation urbaine au programme",
+      "title": "Loi logement adoptée : passoires énergétiques et rénovation urbaine",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/economie/logement-les-deputes-assouplissent-l-interdiction-de-louer-les-passoires-energetiques-31946150.php",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "Immobilier neuf en crise : Nexity supprime un quart de ses effectifs, l'ancien résiste",
-      "source": "Le Monde Immobilier",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
-      "published_label": "aujourd'hui"
-    },
-    {
-      "title": "Aides à l'insonorisation revalorisées pour les logements près de l'aéroport de Bordeaux",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/ile-de-france/paris/le-gouvernement-va-augmenter-les-aides-a-l-insonorisation-des-logements-proches-de-11-aeroports-dont-celui-de-bordeaux-31928017.php",
       "published_label": "il y a 3 jours"
     },
     {
-      "title": "Immobilier neuf : les leviers du rebond selon Cogedim",
+      "title": "Budget 2027 : ce qui change pour les propriétaires louant en meublé",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/immobilier-neuf-les-leviers-du-rebond-20261217",
+      "url": "https://immobilier.lefigaro.fr/article/un-veritable-dedain-pour-les-investisseurs-immobiliers-ce-que-va-changer-le-budget-2027-pour-les-proprietaires-qui-louent-en-meuble-20261219",
+      "published_label": "ce matin"
+    },
+    {
+      "title": "Immobilier neuf en crise face aux taux, le marché de l'ancien résiste",
+      "source": "Le Monde Immobilier",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
       "published_label": "hier"
     },
     {
-      "title": "Bordeaux : feu vert pour rafraîchir le quartier Canopia avec l'eau de la Garonne",
+      "title": "Bordeaux : réseau de froid pour le quartier Canopia via la Garonne",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/gironde/bordeaux/bordeaux-feu-vert-pour-rafraichir-le-quartier-canopia-grace-a-l-eau-de-la-garonne-31957992.php",
-      "published_label": "hier"
+      "published_label": "il y a 2 jours"
+    },
+    {
+      "title": "Location touristique : multiplier les plateformes peut alourdir votre imposition",
+      "source": "Le Monde Immobilier",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/16/location-touristique-pourquoi-multiplier-les-plateformes-peut-augmenter-votre-imposition_6822192_1657007.html",
+      "published_label": "il y a 3 jours"
     }
   ]
 }
