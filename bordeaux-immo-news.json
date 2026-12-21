@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-20T11:42:25.756Z",
+  "updated_at": "2026-12-21T14:23:43.627Z",
   "articles": [
     {
-      "title": "Immobilier neuf mis à terre par la hausse des taux, l'ancien résiste",
-      "source": "Le Monde Immobilier",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
+      "title": "Budget 2027 : ce qui change pour les propriétaires louant en meublé",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/un-veritable-dedain-pour-les-investisseurs-immobiliers-ce-que-va-changer-le-budget-2027-pour-les-proprietaires-qui-louent-en-meuble-20261219",
       "published_label": "il y a 2 jours"
     },
     {
-      "title": "Budget 2027 : ce qui change pour les propriétaires qui louent en meublé",
+      "title": "Taxe foncière, résidences secondaires… les 8 questions des propriétaires pour 2027",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/un-veritable-dedain-pour-les-investisseurs-immobiliers-ce-que-va-changer-le-budget-2027-pour-les-proprietaires-qui-louent-en-meuble-20261219",
-      "published_label": "hier"
-    },
-    {
-      "title": "Immobilier neuf : les leviers du rebond selon Cogedim",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/immobilier-neuf-les-leviers-du-rebond-20261217",
-      "published_label": "il y a 3 jours"
-    },
-    {
-      "title": "Bordeaux : feu vert pour rafraîchir le quartier Canopia via l'eau de la Garonne",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/bordeaux/bordeaux-feu-vert-pour-rafraichir-le-quartier-canopia-grace-a-l-eau-de-la-garonne-31957992.php",
-      "published_label": "il y a 3 jours"
+      "url": "https://immobilier.lefigaro.fr/article/taxe-d-habitation-taxe-fonciere-residences-secondaires-ces-8-questions-qui-inquietent-les-proprietaires-pour-2027-20261221",
+      "published_label": "aujourd'hui"
     },
     {
       "title": "Aytré instaure une taxe sur les logements vacants pour 166 000 € de recettes",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/charente-maritime/aytre/aytre-la-municipalite-instaure-une-nouvelle-taxe-sur-les-logements-vacants-31966911.php",
-      "published_label": "il y a 2 jours"
+      "published_label": "il y a 3 jours"
+    },
+    {
+      "title": "Bergerac s'engage avec l'EPF Nouvelle-Aquitaine pour sauvegarder son centre historique",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/dordogne/bergerac/tirer-les-lecons-de-l-incendie-la-ville-de-bergerac-s-engage-pour-sauvegarder-son-centre-historique-31965997.php",
+      "published_label": "il y a 3 jours"
+    },
+    {
+      "title": "Saint-Barthélemy-d'Agenais : +10 % de population après le Covid, l'exode urbain confirmé",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/lot-et-garonne/saint-barthelemy-d-agenais/nous-avons-vu-arriver-des-jeunes-couples-avec-des-bebes-a-saint-barthelemy-d-agenais-la-population-a-grimpe-de-10-apres-les-annees-covid-31957425.php",
+      "published_label": "il y a 3 jours"
     }
   ]
 }
