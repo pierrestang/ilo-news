@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-21T14:23:43.627Z",
+  "updated_at": "2026-12-22T13:34:23.319Z",
   "articles": [
     {
-      "title": "Budget 2027 : ce qui change pour les propriétaires louant en meublé",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/un-veritable-dedain-pour-les-investisseurs-immobiliers-ce-que-va-changer-le-budget-2027-pour-les-proprietaires-qui-louent-en-meuble-20261219",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "Taxe foncière, résidences secondaires… les 8 questions des propriétaires pour 2027",
+      "title": "Taxe foncière, résidences secondaires : 8 questions qui inquiètent les propriétaires pour 2027",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/taxe-d-habitation-taxe-fonciere-residences-secondaires-ces-8-questions-qui-inquietent-les-proprietaires-pour-2027-20261221",
-      "published_label": "aujourd'hui"
+      "published_label": "hier"
     },
     {
-      "title": "Aytré instaure une taxe sur les logements vacants pour 166 000 € de recettes",
+      "title": "Habitalys annonce 35 M€ d'investissement et 167 logements sociaux en Lot-et-Garonne pour 2027",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/charente-maritime/aytre/aytre-la-municipalite-instaure-une-nouvelle-taxe-sur-les-logements-vacants-31966911.php",
-      "published_label": "il y a 3 jours"
+      "url": "https://www.sudouest.fr/societe/logement/en-lot-et-garonne-et-pour-2027-le-bailleur-social-habitalys-annonce-35-millions-d-investissement-et-la-livraison-de-167-logements-32001699.php",
+      "published_label": "ce matin"
     },
     {
-      "title": "Bergerac s'engage avec l'EPF Nouvelle-Aquitaine pour sauvegarder son centre historique",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/dordogne/bergerac/tirer-les-lecons-de-l-incendie-la-ville-de-bergerac-s-engage-pour-sauvegarder-son-centre-historique-31965997.php",
-      "published_label": "il y a 3 jours"
+      "title": "Bordelais : que deviennent les domaines viticoles achetés par des Chinois puis délaissés ?",
+      "source": "20 Minutes Bordeaux",
+      "url": "https://www.20minutes.fr/economie/4271406-20261221-bordelais-deviennent-domaines-viticoles-achetes-chinois-ensuite-delaisses?at_medium=display&at_campaign=149",
+      "published_label": "hier"
     },
     {
-      "title": "Saint-Barthélemy-d'Agenais : +10 % de population après le Covid, l'exode urbain confirmé",
+      "title": "Chauffage urbain à Paris : les tarifs vont grimper de 20 à 30 % en 2027, l'inquiétude monte",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/la-facture-va-grimper-de-20-a-30-a-paris-les-nouveaux-tarifs-du-chauffage-urbain-inquietent-syndics-et-coproprietaires-20261215",
+      "published_label": "hier"
+    },
+    {
+      "title": "Saint-Savin : la commune candidate pour acquérir l'ancien bâtiment de la gendarmerie",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/lot-et-garonne/saint-barthelemy-d-agenais/nous-avons-vu-arriver-des-jeunes-couples-avec-des-bebes-a-saint-barthelemy-d-agenais-la-population-a-grimpe-de-10-apres-les-annees-covid-31957425.php",
-      "published_label": "il y a 3 jours"
+      "url": "https://www.sudouest.fr/gironde/bordeaux/saint-savin-l-acquisition-du-batiment-de-l-ancienne-gendarmerie-est-dans-le-viseur-de-la-municipalite-32000657.php",
+      "published_label": "hier"
     }
   ]
 }
