@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-23T13:11:22.446Z",
+  "updated_at": "2026-12-24T13:20:11.420Z",
   "articles": [
     {
-      "title": "8 questions fiscales qui inquiètent les propriétaires pour 2027",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/taxe-d-habitation-taxe-fonciere-residences-secondaires-ces-8-questions-qui-inquietent-les-proprietaires-pour-2027-20261221",
-      "published_label": "il y a 2 jours"
+      "title": "Gironde : les terrains familiaux pour gens du voyage, plébiscités mais trop rares",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/gens-du-voyage-j-ai-essaye-de-vivre-en-appartement-mais-j-etouffais-des-terrains-familiaux-plebiscites-mais-encore-trop-rares-en-gironde-31913392.php",
+      "published_label": "aujourd'hui"
     },
     {
-      "title": "Habitalys investit 35 M€ et livrera 167 logements sociaux en Lot-et-Garonne en 2027",
+      "title": "Lot-et-Garonne : Habitalys rachète la friche des Résidences d'Aquitaine après 16 ans de galère",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/lot-et-garonne/boe/on-est-enfin-debarrasse-apres-16-ans-de-galere-pour-43-coproprietaires-la-friche-des-residences-d-aquitaine-rachetee-par-le-bailleur-social-habitalys-32018004.php",
+      "published_label": "aujourd'hui"
+    },
+    {
+      "title": "Habitalys annonce 35 M€ d'investissement et 167 logements livrés en 2027 en Lot-et-Garonne",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/societe/logement/en-lot-et-garonne-et-pour-2027-le-bailleur-social-habitalys-annonce-35-millions-d-investissement-et-la-livraison-de-167-logements-32001699.php",
       "published_label": "il y a 2 jours"
     },
     {
-      "title": "Chauffage urbain à Paris : hausse de 20 à 30 % en 2027, syndics et copropriétaires inquiets",
+      "title": "Libourne : un projet de logement pour femmes battues crée la polémique au conseil municipal",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/libourne/libourne-un-projet-de-logement-pour-femmes-battues-provoque-un-vif-accrochage-au-conseil-municipal-32000362.php",
+      "published_label": "il y a 3 jours"
+    },
+    {
+      "title": "Paris : hausse de 20 à 30 % des tarifs du chauffage urbain en 2027, syndics inquiets",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/la-facture-va-grimper-de-20-a-30-a-paris-les-nouveaux-tarifs-du-chauffage-urbain-inquietent-syndics-et-coproprietaires-20261215",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "Bordelais : que deviennent les domaines viticoles achetés puis délaissés par des Chinois ?",
-      "source": "20 Minutes Bordeaux",
-      "url": "https://www.20minutes.fr/economie/4271406-20261221-bordelais-deviennent-domaines-viticoles-achetes-chinois-ensuite-delaisses?at_medium=display&at_campaign=149",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "Une appli aide les locataires à faire valoir leur droit à un logement décent",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/lot-et-garonne/agen/un-logement-decent-c-est-un-droit-ce-lot-et-garonnais-a-developpe-une-application-contre-le-mal-logement-au-service-des-locataires-31968623.php",
-      "published_label": "il y a 2 jours"
+      "published_label": "il y a 3 jours"
     }
   ]
 }
