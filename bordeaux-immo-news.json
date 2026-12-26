@@ -1,35 +1,23 @@
 {
-  "updated_at": "2026-12-25T13:09:04.874Z",
+  "updated_at": "2026-12-26T12:31:28.626Z",
   "articles": [
     {
-      "title": "Terrains familiaux pour gens du voyage : encore trop rares en Gironde",
+      "title": "DPE : les logements de classe C vont devenir la norme dès 2027, vigilance requise",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
+      "published_label": "il y a 2 jours"
+    },
+    {
+      "title": "Gironde : terrains familiaux pour gens du voyage, des solutions encore trop rares",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/gironde/gens-du-voyage-j-ai-essaye-de-vivre-en-appartement-mais-j-etouffais-des-terrains-familiaux-plebiscites-mais-encore-trop-rares-en-gironde-31913392.php",
-      "published_label": "hier"
+      "published_label": "il y a 4 jours"
     },
     {
-      "title": "Lot-et-Garonne : une friche de 43 copropriétaires rachetée par le bailleur Habitalys",
+      "title": "Lot-et-Garonne : une friche de copropriété rachetée par le bailleur social Habitalys après 16 ans",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/lot-et-garonne/boe/on-est-enfin-debarrasse-apres-16-ans-de-galere-pour-43-coproprietaires-la-friche-des-residences-d-aquitaine-rachetee-par-le-bailleur-social-habitalys-32018004.php",
-      "published_label": "hier"
-    },
-    {
-      "title": "Une appli aide les locataires à faire valoir leur droit à un logement décent",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/lot-et-garonne/agen/un-logement-decent-c-est-un-droit-ce-lot-et-garonnais-a-developpe-une-application-contre-le-mal-logement-au-service-des-locataires-31968623.php",
-      "published_label": "avant-hier"
-    },
-    {
-      "title": "Des salamandres bloquent un projet de 76 logements : le Conseil d'État tranche",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/des-salamandres-tachetees-ont-bloque-un-projet-immobilier-de-76-logements-20261223",
-      "published_label": "avant-hier"
-    },
-    {
-      "title": "Immeubles parisiens sur anciennes carrières : des appartements s'affaissent",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/il-va-falloir-detruire-tout-l-appartement-des-immeubles-construits-au-dessus-d-anciennes-carrieres-s-affaissent-20261223",
-      "published_label": "avant-hier"
+      "published_label": "il y a 4 jours"
     }
   ]
 }
