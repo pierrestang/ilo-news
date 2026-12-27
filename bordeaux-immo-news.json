@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-26T12:31:28.626Z",
+  "updated_at": "2026-12-27T12:44:18.700Z",
   "articles": [
     {
-      "title": "DPE : les logements de classe C vont devenir la norme dès 2027, vigilance requise",
+      "title": "Réhabilitation de la friche du cinéma Carnot à Agen par des bailleurs sociaux",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/economie/immobilier/friche-du-cinema-carnot-a-agen-le-scenario-de-la-rehabilitation-sera-connu-debut-janvier-32017866.php",
+      "published_label": "hier"
+    },
+    {
+      "title": "Hôtel 5 étoiles à Arcachon : le Groupe Duval maintient son projet malgré l'annulation du permis",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/arcachon/musee-aquarium-d-arcachon-le-groupe-duval-s-accroche-a-son-projet-d-hotel-cinq-etoiles-32034283.php",
+      "published_label": "hier"
+    },
+    {
+      "title": "DPE : les classes C vont devenir la norme dès 2027, sans travaux obligatoires",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "Gironde : terrains familiaux pour gens du voyage, des solutions encore trop rares",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/gens-du-voyage-j-ai-essaye-de-vivre-en-appartement-mais-j-etouffais-des-terrains-familiaux-plebiscites-mais-encore-trop-rares-en-gironde-31913392.php",
-      "published_label": "il y a 4 jours"
-    },
-    {
-      "title": "Lot-et-Garonne : une friche de copropriété rachetée par le bailleur social Habitalys après 16 ans",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/lot-et-garonne/boe/on-est-enfin-debarrasse-apres-16-ans-de-galere-pour-43-coproprietaires-la-friche-des-residences-d-aquitaine-rachetee-par-le-bailleur-social-habitalys-32018004.php",
-      "published_label": "il y a 4 jours"
+      "published_label": "hier"
     }
   ]
 }
