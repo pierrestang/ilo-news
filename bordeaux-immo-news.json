@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-28T15:42:18.242Z",
+  "updated_at": "2026-12-29T14:38:07.339Z",
   "articles": [
     {
-      "title": "DPE : pourquoi les classes C vont devenir la norme sans travaux en 2027",
+      "title": "Réforme du DPE 2027 : les 20 départements où l'impact sera le plus fort",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/a-paris-25-500-logements-ne-seront-plus-des-passoires-thermiques-voici-les-20-departements-ou-la-reforme-du-dpe-en-2027-aura-le-plus-d-impact-20261229",
+      "published_label": "il y a 2 jours"
+    },
+    {
+      "title": "DPE classe C bientôt la norme sans travaux : ce que les acquéreurs doivent savoir",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
+      "published_label": "il y a 3 jours"
+    },
+    {
+      "title": "Le gouvernement veut assouplir la loi SRU sur les quotas de logements sociaux",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/l-objectif-n-est-pas-de-multiplier-les-bras-de-fer-le-gouvernement-veut-adoucir-la-loi-sur-les-quotas-de-hlm-20261229",
       "published_label": "il y a 2 jours"
     },
     {
-      "title": "Taxe foncière, résidences secondaires… : 8 questions qui inquiètent les propriétaires pour 2027",
+      "title": "Taxe foncière, résidences secondaires… 8 questions qui inquiètent les propriétaires en 2027",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/taxe-d-habitation-taxe-fonciere-residences-secondaires-ces-8-questions-qui-inquietent-les-proprietaires-pour-2027-20261221",
-      "published_label": "aujourd'hui"
-    },
-    {
-      "title": "Musée-aquarium d'Arcachon : le Groupe Duval maintient son projet d'hôtel cinq étoiles",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/arcachon/musee-aquarium-d-arcachon-le-groupe-duval-s-accroche-a-son-projet-d-hotel-cinq-etoiles-32034283.php",
       "published_label": "il y a 2 jours"
     },
     {
-      "title": "Syndic condamné pour avoir ignoré les réclamations de copropriétaires pendant un an",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/a-paris-un-syndic-condamne-pour-avoir-ignore-pendant-pres-d-un-an-les-reclamations-d-un-couple-de-coproprietaires-20261228",
-      "published_label": "aujourd'hui"
-    },
-    {
-      "title": "Réhabilitation de la friche du cinéma Carnot à Agen : deux bailleurs sociaux en lice",
+      "title": "Réhabilitation de la friche du cinéma Carnot à Agen : Habitalys et Domofrance candidats",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/economie/immobilier/friche-du-cinema-carnot-a-agen-le-scenario-de-la-rehabilitation-sera-connu-debut-janvier-32017866.php",
-      "published_label": "hier"
+      "published_label": "il y a 3 jours"
     }
   ]
 }
