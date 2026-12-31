@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-30T13:44:20.575Z",
+  "updated_at": "2026-12-31T13:57:20.906Z",
   "articles": [
     {
-      "title": "Mérignac : la pression démographique face au casse-tête du logement",
+      "title": "DPE : pourquoi les logements de classe C vont devenir la norme en 2027",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
+      "published_label": "hier"
+    },
+    {
+      "title": "Réforme du DPE 2027 : les 20 départements où l'impact sera le plus fort",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/a-paris-25-500-logements-ne-seront-plus-des-passoires-thermiques-voici-les-20-departements-ou-la-reforme-du-dpe-en-2027-aura-le-plus-d-impact-20261229",
+      "published_label": "il y a 2 jours"
+    },
+    {
+      "title": "Mérignac : pression démographique et casse-tête du logement",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/gironde/merignac/merignac-avec-la-pression-demographique-le-casse-tete-du-logement-32046154.php",
       "published_label": "hier"
     },
     {
-      "title": "Réforme du DPE 2027 : impact par département sur les passoires thermiques",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/a-paris-25-500-logements-ne-seront-plus-des-passoires-thermiques-voici-les-20-departements-ou-la-reforme-du-dpe-en-2027-aura-le-plus-d-impact-20261229",
+      "title": "Lanton : dix parcelles brûlées classées en zone rouge, non constructibles",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/gironde/lanton/incendie-en-gironde-a-lanton-dix-parcelles-brulees-classees-en-zone-rouge-non-constructibles-32063995.php",
       "published_label": "hier"
     },
     {
-      "title": "DPE classe C : pourquoi elle va devenir la norme sans travaux en 2027",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
-      "published_label": "ce matin"
-    },
-    {
-      "title": "Quotas HLM : le gouvernement veut assouplir les sanctions contre les maires",
-      "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/l-objectif-n-est-pas-de-multiplier-les-bras-de-fer-le-gouvernement-veut-adoucir-la-loi-sur-les-quotas-de-hlm-20261229",
-      "published_label": "hier"
-    },
-    {
-      "title": "Taxe foncière, résidences secondaires… 8 questions qui inquiètent les propriétaires en 2027",
+      "title": "Taxe foncière, résidences secondaires… : 8 questions qui inquiètent les propriétaires en 2027",
       "source": "Le Figaro Immobilier",
       "url": "https://immobilier.lefigaro.fr/article/taxe-d-habitation-taxe-fonciere-residences-secondaires-ces-8-questions-qui-inquietent-les-proprietaires-pour-2027-20261221",
-      "published_label": "hier"
+      "published_label": "il y a 3 jours"
     }
   ]
 }
