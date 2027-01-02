@@ -1,35 +1,35 @@
 {
-  "updated_at": "2027-01-01T14:35:25.245Z",
+  "updated_at": "2027-01-02T13:07:01.038Z",
   "articles": [
     {
-      "title": "Mérignac : pression démographique et casse-tête du logement",
+      "title": "Logement social : l'État face au défi du foncier sur le Bassin d'Arcachon",
       "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/gironde/merignac/merignac-avec-la-pression-demographique-le-casse-tete-du-logement-32046154.php",
+      "url": "https://www.sudouest.fr/gironde/arcachon/logement-social-sur-le-bassin-l-etat-se-heurte-souvent-au-mur-du-foncier-32003320.php",
       "published_label": "il y a 2 jours"
     },
     {
-      "title": "DPE : les classes C vont devenir la norme au 1er janvier 2027",
+      "title": "Impayés de loyer : les règles se durcissent pour les locataires au 1er janvier",
       "source": "Le Figaro Immobilier",
-      "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226",
-      "published_label": "il y a 2 jours"
+      "url": "https://immobilier.lefigaro.fr/article/impayes-de-loyer-les-regles-se-durcissent-pour-les-locataires-au-1er-janvier-20270102",
+      "published_label": "aujourd'hui"
     },
     {
-      "title": "Construction neuve : hausse timide en novembre, crise persistante",
-      "source": "Sud Ouest",
-      "url": "https://www.sudouest.fr/ile-de-france/paris/logement-la-construction-neuve-a-progresse-mollement-en-novembre-32062411.php",
-      "published_label": "il y a 2 jours"
-    },
-    {
-      "title": "Lanton : dix parcelles brûlées classées en zone rouge non constructibles",
+      "title": "Lanton : dix parcelles brûlées classées en zone rouge, non constructibles",
       "source": "Sud Ouest",
       "url": "https://www.sudouest.fr/gironde/lanton/incendie-en-gironde-a-lanton-dix-parcelles-brulees-classees-en-zone-rouge-non-constructibles-32063995.php",
+      "published_label": "il y a 3 jours"
+    },
+    {
+      "title": "Piratage du cadastre : quels risques pour les propriétaires ?",
+      "source": "Le Figaro Immobilier",
+      "url": "https://immobilier.lefigaro.fr/article/quels-sont-les-risques-encourus-par-les-proprietaires-apres-le-piratage-du-site-du-cadastre-20261231",
       "published_label": "il y a 2 jours"
     },
     {
-      "title": "Ce qui change au 1er janvier 2027 pour le budget des ménages",
-      "source": "Le Monde Immobilier",
-      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-      "published_label": "aujourd'hui"
+      "title": "Écoquartier de Bongraine à Aytré : 2027 s'annonce très active sur le chantier",
+      "source": "Sud Ouest",
+      "url": "https://www.sudouest.fr/charente-maritime/aytre/aytre-l-annee-2027-s-annonce-tres-active-sur-le-chantier-de-l-ecoquartier-de-bongraine-32054085.php",
+      "published_label": "il y a 3 jours"
     }
   ]
 }
